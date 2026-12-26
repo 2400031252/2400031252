@@ -1,4 +1,4 @@
-![Banner](https://capsule-render.vercel.app/api?type=waving&color=sky&height=200&section=header&text=AI-Driven%20Language%20Technologies&fontSize=36)
+![Banner](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=AI-Driven%20Language%20Technologies&fontSize=36)
 
 # Hi, I’m Govind Sai Varshith Gulipalli 👋
 
