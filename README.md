@@ -1,7 +1,6 @@
 ![Banner](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=AI-Driven%20Language%20Technologies&fontSize=36)
 
 # Hi, I’m Govind Sai Varshith Gulipalli 👋
-# Hi, I’m Govind Sai Varshith Gulipalli 👋
 
 **B.Tech Computer Science and Engineering student at Koneru Lakshmaiah University**
 Specializing in **AI-driven language technologies**
